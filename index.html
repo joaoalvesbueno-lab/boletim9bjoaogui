@@ -1,11 +1,104 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Boletim 9b</title>
+    <meta name="description" content="Boletim Digital do 9º Ano">
+    <title>Boletim Digital | 9º Ano</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>bolotim 9b</h1>
+
+    <header class="header">
+        <div class="header-content">
+            <div>
+                <p class="tag">ÁREA DO ESTUDANTE</p>
+                <h1>Boletim Digital</h1>
+                <p class="subtitle">Acompanhamento acadêmico • 9º Ano</p>
+            </div>
+            <span class="school-year">2026</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="student-section">
+            <div>
+                <p class="label">ESTUDANTE</p>
+                <h2>Estudante Exemplo</h2>
+            </div>
+            <span class="student-class">9º Ano</span>
+        </section>
+
+        <section class="summary">
+            <div class="summary-card">
+                <p>Média geral</p>
+                <h2 id="mediaGeral">—</h2>
+                <span>Desempenho acadêmico</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Total de faltas</p>
+                <h2 id="totalFaltas">—</h2>
+                <span>Faltas acumuladas</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Bom desempenho</p>
+                <h2 id="bomDesempenho">—</h2>
+                <span>Disciplinas com média ≥ 6</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Atenção</p>
+                <h2 id="atencao">—</h2>
+                <span>Disciplinas abaixo de 6</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Frequência</p>
+                <h2>92%</h2>
+                <span>Frequência adequada</span>
+            </div>
+        </section>
+
+        <section class="grades-section">
+            <div class="section-heading">
+                <div>
+                    <p class="tag">DESEMPENHO</p>
+                    <h2>Notas por disciplina</h2>
+                </div>
+                <span class="total-subjects">15 disciplinas</span>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Disciplina</th>
+                            <th>1º Tri</th>
+                            <th>2º Tri</th>
+                            <th>3º Tri</th>
+                            <th>Média</th>
+                            <th>Faltas</th>
+                            <th>Situação</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabelaNotas">
+                        <!-- O JavaScript preencherá as disciplinas aqui -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer>
+            <p>Boletim Digital • 9º Ano</p>
+            <p>Projeto de Educação Digital</p>
+        </footer>
+
+    </main>
+
 </body>
 </html>
